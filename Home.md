@@ -1,4 +1,5 @@
 # 微信小程序-英语划词阅读
+Demo图片，加载较慢
 ![此处为demo图片](https://github.com/BoatLake/WordReading/blob/master/page1.jpg)
 ## 一、项目实施的目的、意义
    本项目旨在为用户提供一个便捷、轻量、实用的英语阅读学习应用，提供快捷查词、翻译、生词本、文章推送 、文章分享等功能。
